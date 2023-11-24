@@ -1,1 +1,1 @@
-Fix dupplicated sources
+Fix dupplicated sources when building the mod
